@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Do you earn £139 or less a week? - Check if you can get Carer's Allowance - GOV.UK</title>
+  <link rel="stylesheet" href="../node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.css">
+  <link rel="stylesheet" href="../css/app.css">
+</head>
+<body class="govuk-template__body">
+  <script>document.body.className += ' js-enabled';</script>
+
+  <a href="#main-content" class="govuk-skip-link" data-module="govuk-skip-link">
+    Skip to main content
+  </a>
+
+  <header class="govuk-header" data-module="govuk-header">
+    <div class="govuk-header__container govuk-width-container">
+      <div class="govuk-header__logo">
+        <a href="/" class="govuk-header__link govuk-header__link--homepage">
+          <span class="govuk-header__logotype">
+            <span class="govuk-header__logotype-text">GOV.UK</span>
+          </span>
+        </a>
+      </div>
+      <div class="govuk-header__content">
+        <a href="../index.html" class="govuk-header__link govuk-header__service-name">
+          Check if you can get Carer's Allowance
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="govuk-width-container">
+    <div class="govuk-phase-banner">
+      <p class="govuk-phase-banner__content">
+        <strong class="govuk-tag govuk-phase-banner__content__tag">
+          Prototype
+        </strong>
+        <span class="govuk-phase-banner__text">
+          This is a prototype. Your data will not be saved.
+        </span>
+      </p>
+    </div>
+
+    <a href="hours.html" class="govuk-back-link">Back</a>
+
+    <main class="govuk-main-wrapper" id="main-content">
+      <div class="govuk-grid-row">
+        <div class="govuk-grid-column-two-thirds">
+
+          <form action="check-answers.html" method="get">
+            <div class="govuk-form-group">
+              <fieldset class="govuk-fieldset" aria-describedby="earnings-hint">
+                <legend class="govuk-fieldset__legend govuk-fieldset__legend--l">
+                  <h1 class="govuk-fieldset__heading">
+                    Do you earn £139 or less a week?
+                  </h1>
+                </legend>
+
+                <div id="earnings-hint" class="govuk-hint">
+                  This is your earnings after tax and National Insurance, not including any benefits.
+                </div>
+
+                <div class="govuk-radios" data-module="govuk-radios">
+                  <div class="govuk-radios__item">
+                    <input class="govuk-radios__input" id="earnings-yes" name="earnings"
+                           type="radio" value="yes" data-aria-controls="conditional-earnings-yes">
+                    <label class="govuk-label govuk-radios__label" for="earnings-yes">
+                      Yes, I earn £139 or less
+                    </label>
+                  </div>
+
+                  <div class="govuk-radios__conditional govuk-radios__conditional--hidden"
+                       id="conditional-earnings-yes">
+                    <div class="govuk-form-group">
+                      <label class="govuk-label" for="earnings-amount">
+                        How much do you earn per week?
+                      </label>
+                      <div id="earnings-amount-hint" class="govuk-hint">
+                        After tax and National Insurance
+                      </div>
+                      <div class="govuk-input__wrapper">
+                        <div class="govuk-input__prefix" aria-hidden="true">£</div>
+                        <input class="govuk-input govuk-input--width-5" id="earnings-amount"
+                               name="earnings-amount" type="text" spellcheck="false"
+                               aria-describedby="earnings-amount-hint">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="govuk-radios__item">
+                    <input class="govuk-radios__input" id="earnings-no" name="earnings"
+                           type="radio" value="no">
+                    <label class="govuk-label govuk-radios__label" for="earnings-no">
+                      No, I earn more than £139
+                    </label>
+                  </div>
+
+                  <div class="govuk-radios__divider">or</div>
+
+                  <div class="govuk-radios__item">
+                    <input class="govuk-radios__input" id="earnings-none" name="earnings"
+                           type="radio" value="none">
+                    <label class="govuk-label govuk-radios__label" for="earnings-none">
+                      I don't have any earnings
+                    </label>
+                  </div>
+                </div>
+              </fieldset>
+            </div>
+
+            <button type="submit" class="govuk-button" data-module="govuk-button">
+              Continue
+            </button>
+          </form>
+
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="govuk-footer">
+    <div class="govuk-width-container">
+      <div class="govuk-footer__meta">
+        <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+          <span class="govuk-footer__licence-description">
+            Prototype for learning purposes
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { initAll } from '../node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.js'
+    initAll()
+  </script>
+</body>
+</html>

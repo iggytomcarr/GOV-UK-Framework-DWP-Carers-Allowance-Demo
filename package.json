@@ -1,0 +1,15 @@
+{
+  "name": "gov-uk-carers-allowance-demo",
+  "version": "1.0.0",
+  "description": "GOV.UK Frontend learning prototype - Carer's Allowance eligibility checker",
+  "private": true,
+  "scripts": {
+    "start": "npx http-server -p 3000 -o"
+  },
+  "dependencies": {
+    "govuk-frontend": "^5.8.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

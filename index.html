@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en" class="govuk-template">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Check if you can get Carer's Allowance - GOV.UK</title>
+  <link rel="stylesheet" href="node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body class="govuk-template__body">
+  <script>document.body.className += ' js-enabled';</script>
+
+  <a href="#main-content" class="govuk-skip-link" data-module="govuk-skip-link">
+    Skip to main content
+  </a>
+
+  <header class="govuk-header" data-module="govuk-header">
+    <div class="govuk-header__container govuk-width-container">
+      <div class="govuk-header__logo">
+        <a href="/" class="govuk-header__link govuk-header__link--homepage">
+          <span class="govuk-header__logotype">
+            <span class="govuk-header__logotype-text">GOV.UK</span>
+          </span>
+        </a>
+      </div>
+      <div class="govuk-header__content">
+        <a href="index.html" class="govuk-header__link govuk-header__service-name">
+          Check if you can get Carer's Allowance
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="govuk-width-container">
+    <div class="govuk-phase-banner">
+      <p class="govuk-phase-banner__content">
+        <strong class="govuk-tag govuk-phase-banner__content__tag">
+          Prototype
+        </strong>
+        <span class="govuk-phase-banner__text">
+          This is a prototype. Your data will not be saved.
+        </span>
+      </p>
+    </div>
+
+    <main class="govuk-main-wrapper" id="main-content">
+      <div class="govuk-grid-row">
+        <div class="govuk-grid-column-two-thirds">
+          <h1 class="govuk-heading-xl">Check if you can get Carer's Allowance</h1>
+
+          <p class="govuk-body">Use this service to check if you're eligible for Carer's Allowance.</p>
+
+          <p class="govuk-body">It only takes a few minutes.</p>
+
+          <h2 class="govuk-heading-m">Before you start</h2>
+
+          <p class="govuk-body">You'll need to know:</p>
+          <ul class="govuk-list govuk-list--bullet">
+            <li>how many hours a week you spend caring</li>
+            <li>your weekly earnings (if you work)</li>
+          </ul>
+
+          <a href="pages/age.html" role="button" draggable="false"
+             class="govuk-button govuk-button--start" data-module="govuk-button">
+            Start now
+            <svg class="govuk-button__start-icon" xmlns="http://www.w3.org/2000/svg"
+                 width="17.5" height="19" viewBox="0 0 33 40" aria-hidden="true" focusable="false">
+              <path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="govuk-footer">
+    <div class="govuk-width-container">
+      <div class="govuk-footer__meta">
+        <div class="govuk-footer__meta-item govuk-footer__meta-item--grow">
+          <span class="govuk-footer__licence-description">
+            Prototype for learning purposes
+          </span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.js"></script>
+  <script type="module">
+    import { initAll } from './node_modules/govuk-frontend/dist/govuk/govuk-frontend.min.js'
+    initAll()
+  </script>
+</body>
+</html>
